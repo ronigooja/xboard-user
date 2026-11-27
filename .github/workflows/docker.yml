@@ -7,10 +7,7 @@ name: Docker
 
 on:
   push:
-    branches: [ "main" ]
     tags: [ 'v*.*.*', 'beta-*.*', 'alpha-*.*', 'v*.*.*-rc*' ]
-  pull_request:
-    branches: [ "main" ]
   workflow_dispatch:
 
 env:
